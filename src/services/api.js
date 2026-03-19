@@ -1,4 +1,4 @@
-const BASE_URL = "http://localhost:3000";
+const BASE_URL = "https://e-commerce-crud-backend.onrender.com";
 
 export const getProducts = async (search = "", sort = "") => {
   const res = await fetch(
